@@ -149,26 +149,3 @@ sudo usermod -aG docker $USER
 
 ```
 source venv/bin/activate
-```
-
----
-
-## 🚀 Future Improvements
-
-* Add SSL (Let's Encrypt)
-* Add firewall rules (ufw/firewalld)
-* Add SELinux support
-* Add advanced configuration templates
-* Add Testinfra validation
-
----
-
-## 📄 License
-
-MIT License
-
----
-
-## 👤 Author
-
-Venkat
