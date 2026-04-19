@@ -1,0 +1,8 @@
+---
+- name: Verify
+  hosts: all
+  tasks:
+    - name: Check nginx installed
+      command: nginx -v
+      register: result
+      failed_when: result.rc != 0

@@ -1,0 +1,22 @@
+---
+- name: Gather facts
+  setup:
+
+- name: Install nginx (Debian/Ubuntu)
+  apt:
+    name: nginx
+    state: present
+    update_cache: yes
+  when: ansible_facts['os_family'] == "Debian"
+
+- name: Install nginx (RHEL/CentOS)
+  yum:
+    name: nginx
+    state: present
+  when: ansible_facts['os_family'] == "RedHat"
+
+- name: Ensure nginx is started
+  service:
+    name: nginx
+    state: started
+    enabled: true
